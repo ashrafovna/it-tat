@@ -1,0 +1,172 @@
+@import url('https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+.max-width {
+    max-width: 1300px;
+    margin: auto;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.container::selection {
+    color: white;
+    background: #3d51e3;
+}
+
+/* ? HEADER  */
+
+.nav-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: fixed;
+    left: 150px;
+    right: 150px;
+    z-index: 5;
+    padding: 10px;
+    color: black;
+    background-color: rgb(247, 250, 250);
+}
+
+.logo img {
+    width: 100px;
+}
+
+.nav-container .links {
+    display: flex;
+    gap: 3rem;
+    align-items: center;
+}
+
+.nav-container .links a {
+    font-size: 1.2rem;
+    color: black;
+    text-decoration: none;
+    transition: 0.3s linear;
+}
+
+.nav-container .links a::before {
+    content: "";
+    position: absolute;
+    bottom: -3px;
+    left: 0;
+    height: 3px;
+    transition: 0.2s linear;
+}
+
+.nav-container .btn-contact {
+    background-color: #3d51e3;
+    color: #fff;
+    padding: 10px 15px;
+    border-radius: 10px;
+    transition: 0.2s linear;
+}
+
+.nav-container .links a:hover {
+    color: #3d51e3;
+}
+
+.btn-contact .contact-btn a {
+    color: #fff;
+}
+
+.btn-contact :hover {
+    background-color: #051272;
+    color: #fff;
+}
+
+.link>.number {
+    color: #3d51e3;
+    font-size: 20px;
+}
+
+.bx-phone {
+    font-size: 25px;
+    color: #051272;
+}
+
+/* hero  */
+
+section {
+    height: 100vh;
+}
+
+.content {
+    height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+
+.main-container .content h1 {
+    color: #051272;
+    font-family: ;
+    min-height: 100px;
+    text-align: center;
+    font-size: clamp(1rem, 2rem + 4vw, 3rem);
+}
+
+.content>h1 {
+    font-family: "PT Serif", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.main {
+    display: flex;
+}
+
+.main img {
+    width: 500px;
+}
+
+.cards {
+    margin-left: 15px;
+    padding: 15px;
+    border-radius: 10px;
+    background-color: #3d51e3;
+}
+
+.card {
+    margin-top: 7px;
+    padding: 6px;
+    color: #fff;
+    border: 1px solid white;
+    border-radius: 6px;
+}
+
+.cardd {
+    padding-top: 30px;
+    margin-top: 5px;
+    margin-left: 15px;
+    background-color: #3d51e3;
+    padding: 10px;
+    color: #fff;
+    border: 1px solid white;
+    border-radius: 10px;
+}
+
+button {
+    background-color: #3d51e3;
+    color: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid white;
+    text-decoration: none;
+}
+
+button:hover {
+    background-color: #fff;
+    color: #3d51e3;
+}
+
