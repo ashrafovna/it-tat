@@ -71,6 +71,7 @@ li {
 
 header ul li {
     list-style: none;
+    transition: all .4s ease;
 }
 
 
@@ -147,6 +148,12 @@ a {
 
 .header-cont {
     box-shadow: 0px 5px 10px rgb(213, 208, 208);
+    left: 0;
+    right: 0;
+    top: 0;
+    background-color: #fff;
+    position: fixed;
+    z-index: 11;
 }
 
 
@@ -159,6 +166,12 @@ header {
 header>img {
     max-width: 110px;
     width: 100%;
+    cursor: pointer;
+    transition: all .4s ease;
+
+    &:hover {
+        transform: scale(1.2);
+    }
 }
 
 header>ul>li {
@@ -192,11 +205,7 @@ header li:hover {
 
 /* ? home */
 .home-cont {
-    margin-top: 35px;
-}
-
-main {
-    margin-top: 45px;
+    margin-top: 130px;
 }
 
 .home-cont h1 {
@@ -205,43 +214,55 @@ main {
     font-size: var(--font-size-45);
 }
 
+main {
+    margin-top: 45px;
+}
+
+
 .home-cont img {
     width: 500px;
     height: 380px;
 }
 
 .courses {
-    width: 220px;
-    height: 380px;
-    flex-direction: column;
-    background-color: var(--primary-color);
-    border-radius: 12px;
-    padding: 1rem;
-    text-align: start;
-}
-
-.courses>button {
-    display: block;
-    padding: 5px 15px;
-    background-color: var(--primary-color);
-    color: var(--white);
-    font-weight: var(--font-weight-500);
-    font-size: var(--font-size-20);
-    border-radius: 7px;
-    margin-top: 5px;
-    border: 1px solid #fff;
-    text-align: left;
-    transition: all .4s ease;
-    cursor: pointer;
-
-    &:hover {
-        background-color: #fff;
-        color: var(--primary-color);
+    div {
+        width: 220px;
+        height: 380px;
+        flex-direction: column;
+        align-items: flex-start;
+        background-color: var(--primary-color);
+        border-radius: 12px;
+        padding: 10px;
+        text-align: start;
+        display: flex;
+        justify-content: flex-end;
     }
 }
 
-.courses>:first-child {
-    margin-top: 30px;
+.courses {
+
+    div {
+
+        button {
+            padding: 3px 10px;
+            background-color: var(--primary-color);
+            color: var(--white);
+            font-weight: var(--font-weight-500);
+            font-size: var(--font-size-20);
+            border-radius: 7px;
+            margin-top: 5px;
+            border: 1px solid #fff;
+            text-align: left;
+            transition: all .4s ease;
+            cursor: pointer;
+            width: fit-content;
+
+            &:hover {
+                background-color: #fff;
+                color: var(--primary-color);
+            }
+        }
+    }
 }
 
 .consultatsiya {
@@ -280,7 +301,7 @@ main {
 
 /* ? main  */
 .main-cont {
-    margin-top: 80px;
+    margin-top: 100px;
     text-align: center;
     display: flex;
     justify-content: center;
@@ -352,6 +373,7 @@ main {
 
 .cours-cont {
     background: var(--primary-color);
+    margin-top: 100px;
 }
 
 .cours-cont h1 {
@@ -363,12 +385,15 @@ main {
 
 .cardd {
     background: #fff;
-    width: 400px;
+    width: 420px;
     height: 450px;
     padding: 25px;
     border-radius: 20px;
     position: relative;
     cursor: pointer;
+    overflow: hidden;
+    transition: all .4s ease;
+
 
     &:hover {
         transform: translatey(-10px);
@@ -435,7 +460,7 @@ p {
     margin-bottom: 50px;
 }
 
-.image>button {
+.image1>button {
     cursor: pointer;
     background-color: #fff;
     border: none;
@@ -455,38 +480,415 @@ p {
     }
 }
 
-.image>img {
-    width: 300px;
-    display: flex;
-    justify-content: flex-end;
+.image1>img {
+    width: 370px;
+    position: relative;
+    left: 140px;
+    bottom: 30px;
+    z-index: 9;
 }
+
+
 
 /* ? coworking  */
 
-.cowork h1{
+.cowork h1 {
     color: var(--var-color);
-    margin-top: 80px;
+    margin-top: 100px;
     text-align: center;
 }
 
-.foto{
+.foto {
     display: flex;
     gap: 20px;
-    margin-top: 50px;
+    margin-top: 30px;
     margin-bottom: 30px;
 }
 
-.cow1{
-    width: 650px;
+.cow1 {
+    width: 640px;
     border-radius: 25px;
+    object-fit: cover;
+
 }
-.cow2{
+
+.cow2 {
     display: flex;
     gap: 20px;
     flex-direction: column;
 }
-.cow3{
-    width: 600px;
+
+.cow3 {
+    width: 640px;
     height: 250px;
     border-radius: 25px;
+    object-fit: cover;
+
+}
+
+/* ? talim  */
+
+.talim {
+    background-color: var(--primary-color);
+    padding-bottom: 100px;
+}
+
+.talim h1 {
+    color: var(--var-color);
+    margin-top: 100px;
+    text-align: center;
+    color: #fff;
+    padding-top: 50px;
+}
+
+
+
+.individual {
+    margin-top: 50px;
+    padding: 25px;
+    width: 650px;
+    height: 530px;
+    background-color: #fff;
+    border-radius: 15px;
+
+    h2 {
+        color: var(--primary-color);
+        padding-bottom: 20px;
+    }
+
+    img {
+        width: 350px;
+        position: relative;
+        left: 250px;
+        bottom: 30px;
+
+    }
+}
+
+.mini-guruh {
+    margin-top: 50px;
+    padding: 25px;
+    width: 650px;
+    height: 250px;
+    background-color: #fff;
+    border-radius: 15px;
+
+    .text-mini {
+        width: 300px;
+    }
+
+    h2 {
+        color: var(--primary-color);
+        padding-bottom: 20px;
+    }
+
+    img {
+        width: 250px;
+        position: relative;
+        bottom: 225px;
+        left: 350px;
+    }
+}
+
+.guruh {
+    margin-top: 30px;
+    padding: 25px;
+    width: 650px;
+    height: 250px;
+    background-color: #fff;
+    border-radius: 15px;
+
+    .text-guruh {
+        width: 300px;
+    }
+
+    h2 {
+        color: var(--primary-color);
+        padding-bottom: 20px;
+    }
+
+    img {
+        width: 250px;
+        position: relative;
+        bottom: 225px;
+        left: 350px;
+    }
+}
+
+/* ? fedback  */
+.fedback-cont {
+    margin-bottom: 100px;
+}
+
+.fedback-cont h1 {
+    color: var(--var-color);
+    margin-top: 100px;
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+.video {
+    border-radius: 20px;
+    width: 417px;
+    height: 500px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    object-fit: cover;
+}
+
+.card-fedback {
+    display: flex;
+    text-align: center;
+    gap: 25px;
+}
+
+.con-card {
+    display: flexbox;
+}
+
+.card-btn {
+    text-align: center;
+    margin-top: 50px;
+
+    .bx-left-arrow-alt,
+    .bx-right-arrow-alt {
+        font-size: 30px;
+    }
+
+    button {
+        border: 1px solid var(--primary-color);
+        padding: 15px;
+        cursor: pointer;
+        margin-left: 15px;
+        border-radius: 15px;
+        background-color: #fff;
+        transition: all .4s ease;
+
+
+        &:hover {
+            background-color: var(--primary-color);
+            color: #fff;
+        }
+    }
+}
+
+/* ? work  */
+
+.cont-work h1 {
+    color: var(--var-color);
+    margin-top: 100px;
+    text-align: center;
+}
+
+.cont-work {
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+.works {
+    display: block;
+}
+
+.work {
+    display: flex;
+    gap: 20px;
+    margin-top: 50px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+
+
+    img {
+        background-size: cover;
+        height: 100px;
+        margin: 10px 20px;
+        object-fit: cover;
+        margin-left: 50px;
+    }
+}
+
+.work2 {
+    display: flex;
+    gap: 20px;
+    margin-top: 50px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+
+
+    img {
+        background-size: cover;
+        height: 100px;
+        margin: 10px 20px;
+        object-fit: cover;
+        margin-left: 50px;
+    }
+}
+
+/* ? location  */
+.cont-location h1 {
+    color: var(--var-color);
+    margin-top: 100px;
+    text-align: center;
+}
+
+.loc {
+    margin-top: 50px;
+    margin-bottom: 50px;
+    display: flex;
+    gap: 20px;
+
+    iframe {
+        width: 900px;
+        height: 500px;
+        border-radius: 25px;
+    }
+
+    .loc-card {
+        width: 370px;
+        border-radius: 15px;
+        padding: 13px;
+        box-shadow: 0 0 8px 3px rgb(213, 208, 208);
+
+    }
+
+    .loc-card h2,
+    h5 {
+        color: var(--primary-color);
+    }
+
+    img {
+        margin-top: 10px;
+        margin-bottom: 10px;
+        width: 330px;
+        border-radius: 10px;
+    }
+
+    .orientr {
+        margin-top: 10px;
+    }
+
+    .time {
+        margin-top: 10px;
+    }
+
+    .tel {
+        margin-top: 10px;
+    }
+}
+
+/* royhat otish ?  */
+.cont-royhat {
+    background-color: var(--primary-color);
+    /* padding-bottom: 100px; */
+    /* padding-top: 50px; */
+}
+
+.cont-royhat h1 {
+    color: var(--var-color);
+    text-align: center;
+    color: #fff;
+    padding-top: 100px;
+}
+
+.otish>img {
+    width: 450px;
+    position: relative;
+    left: 100px;
+}
+
+.kurs1>button {
+    border-radius: 20px;
+    width: 200px;
+    height: 55px;
+    margin: 5px;
+}
+
+.kurs2>button {
+    border-radius: 20px;
+    width: 200px;
+    height: 55px;
+    margin: 5px;
+}
+
+.kurs2 {
+    margin-top: 8px;
+}
+
+.white {
+    rotate: 7deg;
+    border: none;
+    color: var(--primary-color);
+}
+
+.blue {
+    rotate: -6deg;
+    color: white;
+    border: 1px solid white;
+    background-color: var(--primary-color);
+}
+
+.konsultat {
+    width: 500px;
+    height: 350px;
+    border-radius: 15px;
+    padding: 20px;
+    position: relative;
+    left: 160px;
+    bottom: 230px;
+    color: white;
+    background-color: rgb(64, 144, 235);
+
+    h1 {
+        padding-top: 0;
+        text-align: start;
+    }
+
+    input {
+        width: 100%;
+        padding: 15px 20px;
+        border-radius: 10px;
+        border: none;
+        margin-top: 10px;
+    }
+
+    button {
+        width: 100%;
+        padding: 15px 20px;
+        border-radius: 10px;
+        border: none;
+        margin-top: 60px;
+        background-color: rgb(64, 144, 235);
+        color: #fff;
+        border: 1px solid #fff;
+        cursor: pointer;
+        transition: all .4s ease;
+
+        &:hover {
+            background-color: #fff;
+            color: var(--primary-color);
+        }
+    }
+
+
+    h4 {
+        margin-top: 10px;
+    }
+}
+
+.bepul {
+    display: flex;
+}
+
+/* tez-tez  */
+
+.cont-tez{
+    margin-bottom: 100px;
+}
+
+.cont-tez h1 {
+    color: var(--var-color);
+    margin-top: 100px;
+    margin-bottom: 50px;
+    text-align: center;
 }
